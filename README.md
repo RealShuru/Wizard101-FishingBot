@@ -6,8 +6,6 @@
 
 Ein automatisierter Fishing-Bot für Wizard101 mit grafischer Benutzeroberfläche (GUI).
 
-Ein automatisierter Fishing-Bot für Wizard101 mit grafischer Benutzeroberfläche (GUI).
-
 ## Features
 
 - Benutzerfreundliche GUI
